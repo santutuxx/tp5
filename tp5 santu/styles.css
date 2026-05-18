@@ -1,0 +1,120 @@
+:root {
+    --color-fondo:#3454D1;
+    --color-texto:#070707;
+    --fuente: arial;
+    --color-primario: #EFEFEF;
+}
+body {
+    font-family: var(--fuente);
+    color: var(--color-texto);
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+h1 {
+ font-size: 2rem;
+ color: var(--color-primario);
+}
+h2 {
+ font-size: 1.5rem;
+ color: var(--color-primario);
+ margin-bottom: 12px;
+}
+h3 {
+ font-size: 1.15rem;
+ color: var(--color-texto);
+ margin-bottom: 8px;
+}
+a {
+ color: var(--color-primario);
+ text-decoration: none;
+}
+header {
+ background-color: black;
+color: white;
+ padding: 24px 32px;
+ text-align: center;
+}
+header h1 {
+ color: white;
+ margin-bottom: 0px;
+}
+/* ===== NAV ===== */
+nav a {
+ color: var(--color-claro);
+ margin: 0 12px;
+ font-weight: bold;
+ padding: 4px 8px;
+}
+nav a:hover {
+ color: white;
+ border-bottom: 2px solid white;
+}
+nav a:active{
+transform: scale(0.94);
+background: white;
+color: black;
+border-radius: 5px;
+}
+main {
+ max-width: 1500px;
+ margin: 0 auto;
+ padding: 32px 24px;
+ background-color: var(--color-fondo);
+}
+section {
+ margin-bottom: 40px;
+ border: 5%;
+}
+article {
+ border: 1px solid var(--color-claro);
+ border-radius: 8px;
+ padding: 16px 20px;
+ margin-bottom: 16px;
+ background-color: var(--color-primario);
+ width: 300px;
+ margin-left: 425px;
+}
+article:hover {
+color: #EFEFEF;
+background-color: #070707;
+box-shadow: #EFEFEF;
+border-color: #EFEFEF;
+ transition: 500ms;
+transform: scale(1.08);
+}
+footer {
+ background-color: var(--color-texto);
+ color: white;
+ text-align: center;
+ padding: 20px;
+ font-size: 0.875rem;
+}
+ul {
+ list-style: none;
+}
+li::before {
+ border-bottom: 1px solid var(--color-claro);
+ content: "🐺";
+}
+a {
+ transition: color 0.3s;
+}
+hr {
+    color: white;
+    height: 0px;
+}
+p::selection{
+    background: #EFEFEF;
+    color: #070707;
+}
+#habilidad{
+    background:#070707;
+    color: #EFEFEF;
+}
+#foto{
+    width:100px;
+    height: 100px;
+    border-radius:100%;
+}
